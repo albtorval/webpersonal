@@ -260,7 +260,7 @@ A podcast by Nono Domingo Ruiz and me, broadcast by [Canal Sur Radio Andalucía]
 ### <span class="specialelite"> `r emo::ji("speaking")` Scientific dissemination and media </span>
 
 - **Boletín de Estadística e Investigación Operativa (BEIO)** - Editorial: "Difusión y divulgación para hacernos visibles". Forte, A.; Torrejon, A. BEIO 42(3), 5–8 (2026), [doi.org/10.63552/beio.2026.42.3.01](https://doi.org/10.63552/beio.2026.42.3.01)
-- **Revista Muy Interesante** - [¿Qué es poesía? ¿Y tú me lo preguntas? Poesía = Óptimo f(Tú)](https://www.fundacionmuyinteresante.org/que-es-poesia-y-tu-me-lo-preguntas-poesia-optimo-ftu.html)
+- **Revista Muy Interesante** - [¿Qué es poesía? ¿Y tú me lo preguntas? Poesía = Óptimo f(Tú)](https://www.fundacionmuyinteresante.org/que-es-poesia-y-tu-me-lo-preguntas-poesia-optimo-ftu.html), [doi.org/10.66806/fundacion_muyinteresante.624266](https://doi.org/10.66806/fundacion_muyinteresante.624266)
 - **III Jornada Jóvenes Investigadores Barreños**
   + [Ayuntamiento de Los Barrios](https://prensa.ayto-losbarrios.es/celebradas-las-iii-jornadas-de-jovenes-investigadores-para-fomentar-el-talento-y-la-orientacion-profesional/)
   + [Área Campo de Gibraltar](https://www.diarioarea.com/los-barrios/los-barrios-acoge-la-iii-edicion-de-las-jornadas-de-jovenes-investigadores-barrenos/)
