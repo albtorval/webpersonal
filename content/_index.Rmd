@@ -94,14 +94,14 @@ Beyond academic research, I actively participate in conferences, seminars, and o
 
 <ul class="badges">
 <li><a href="https://www.imus.us.es/">IMUS &middot; Institute of Mathematics, University of Seville</a></li>
-<li><a href="https://www.euro-online.org/websites/ewgla/">EWGLA &middot; EURO Working Group on Location Analysis</a></li>
+<li><a href="https://www.euro-online.org/websites/ewgla/">EWGLA &middot; EURO Working Group on Locational Analysis</a></li>
 <li><a href="https://www.imstat.org/">IMS &middot; Institute of Mathematical Statistics</a></li>
 <li><a href="https://www.seio.es/">SEIO &middot; Spanish Society of Statistics, Operations Research and Data Science</a></li>
-<li><a href="https://www.rsme.es/">RSME &middot; Spanish Mathematical Society</a></li>
+<li><a href="https://www.rsme.es/">RSME &middot; Royal Spanish Mathematical Society</a></li>
 <li><a href="https://redloca.netlify.app/">REDLOCA &middot; Spanish Location Network</a></li>
 <li><a href="https://sevillarusers.netlify.app/about/">SevillaR &middot; Seville R Users Group</a></li>
 <li><a href="https://r-es.org/">R-Hispano &middot; Spanish R Community</a></li>
-<li><a href="https://institutoecg.es/">ECG &middot; Instituto de Estudios Campogibraltareños</a></li>
+<li><a href="https://institutoecg.es/">IECG &middot; Instituto de Estudios Campogibraltareños</a></li>
 </ul>
 
 </div>
@@ -179,27 +179,28 @@ y con lo puesto... <br>
   + **Thesis supervision**
     - Supervisor of two Bachelor's theses (TFG).
     - Supervisor of one Master's thesis (TFM).
+  + **Recognized teaching seniority** — 1 triennium (4 years, 3 months and 16 days of recognized service), University of Seville. Effective from 01/02/2026.
 
 - <span class="specialelite"> **Contracts and technology transfer** </span>
 
   + **Desarrollo de herramientas de optimización para la gestión inteligente del inventario y la reposición** [(5906/3116)](https://prisma.us.es/financiacion/18519). <br> Contract (art. 60 LOSU) between the Research Foundation of the University of Seville (FIUS) and *Bidafarma S. Coop. And.* PI: *Alberto Torrejón Valenzuela*. <!-- Funding: *€4,840*. Period: *Sep 2026–Dec 2026*. Role: *Principal Investigator*. -->
-  + **Convenio específico de colaboración FISEVI – Universidad de Sevilla (Proyecto ETNIAS)**. <br> Agreement between FISEVI and the University of Seville for the development of administration strategies for neuroprotective therapies in ischaemic stroke. Role: *Member of the research group FQM331, University of Seville*. <!-- Period: *Jan 2024–Dec 2024*. -->
+  + **Convenio específico de colaboración FISEVI – Universidad de Sevilla (Proyecto ETNIAS)**. <br> Agreement between FISEVI and the University of Seville for the development of administration strategies for neuroprotective therapies in ischaemic stroke. Role: *Member of the Research Team*. <!-- Period: *Jan 2024–Dec 2024*. -->
 
 - <span class="specialelite"> **Participation in Research Projects** </span>
 
-  + **Estudio clínico-experimental sobre el efecto de la reducción de sodio en el deterioro cognitivo asociado a enfermedad neurovascular** [(PI25/00474)](https://sede.isciii.gob.es/serviciosecontroller?action=downloadPub&idDocumento=11/09/2025-f1f87b5dd2&idPublicacion=51454). <br> PI: *Dr. Soledad Pérez Sánchez*. <!-- Funding: *€161,713.75*. Period: *Jan 2026–Dec 2028*. Role: *Research Team Member*. -->
-  + **Análisis de efectividad, seguridad y viabilidad de unidades de ictus virtuales** (PI24/01807). <br> PI: *Dr. Ana Barragán Prieto*. <!-- Funding: *€58,750*. Period: *Jan 2025–Dec 2027*. Role: *Collaborating Researcher*. -->
-  + **Efecto de la reducción del consumo de sodio en el deterioro cognitivo asociado a enfermedad neurovascular** (FISEVI 00400200103662, funded by ISANIDAD). <br> PI: *Dr. Soledad Pérez Sánchez*. <!-- Funding: *€5,000*. Period: *Mar 2026–Mar 2027*. Role: *Collaborating Researcher*. -->
-  + **Mathematical optimization for machine learning in complex networks: Foundations and methodological contributions** [(PID2024‑156594NB‑C21)](https://prisma.us.es/financiacion/18006). <br> PIs: *Prof. Justo Puerto, Prof. Víctor Blanco*. <!-- Funding: *€185,000*. Period: *Sep 2025–Aug 2029*. Role: *Research Team Member*. -->
-  + **Red Temática: Ciencia de la Localización y Problemas Relacionados** [(RED2022‑134149‑T)](https://redloca.es/). <br> PI: *Prof. Víctor Blanco*. <!-- Funding: *€20,000*. Period: *Jun 2023–Nov 2025*. Role: *Research Team Member*. -->
-  + **Proyecto ETNIAS: Estrategias para administración de Terapias Neuroprotectoras para el Ictus Isquémico identificado mediante biomarcadores en las Ambulancias de Sevilla** [(PI21/01158)](https://www.fisevi.com/images/documentos/fichas/PI21.01158.pdf). <br> PI: *Dr. Joan Montaner Villalonga*. <!-- Funding: *€246,840*. Period: *Jan 2022–Jun 2026*. Role: *Collaborating Researcher*. -->
-  + **Optimization on data science and network design problems: Large scale network models meet optimization and data science tools** [(PID2020-114594GB-C21)](https://prisma.us.es/financiacion/14686). <br> PIs: *Prof. Justo Puerto, Prof. Víctor Blanco*. <!-- Funding: *€209,935*. Period: *Sep 2021–Jul 2026*. Role: *Contracted Researcher*. -->
-  + **Nuevos resultados sobre los problemas de diseño y optimización en redes complejas: Aplicaciones al diseño de ciudades inteligentes** [(US-1256951)](https://prisma.us.es/financiacion/3200). <br> PIs: *Prof. Justo Puerto, Prof. José F. López-Blázquez*. <!-- Funding: *€80,000*. Period: *Feb 2020–Apr 2022*. Role: *Contracted Researcher*. -->
-  + **Retos de la optimización combinatoria en los nuevos modelos de redes complejas y ciencia de datos** [(P18-FR-1422)](https://prisma.us.es/financiacion/3107). <br> PIs: *Prof. Justo Puerto, Prof. Antonio M. Rodríguez-Chía*. <!-- Funding: *€109,750*. Period: *Jan 2020–Jan 2023*. Role: *Contracted Researcher*. -->
+  + **Estudio clínico-experimental sobre el efecto de la reducción de sodio en el deterioro cognitivo asociado a enfermedad neurovascular** [(PI25/00474)](https://sede.isciii.gob.es/serviciosecontroller?action=downloadPub&idDocumento=11/09/2025-f1f87b5dd2&idPublicacion=51454). <br> PI: *Dr. Soledad Pérez Sánchez*. Role: *Member of the Research Team*. <!-- Funding: *€161,713.75*. Period: *Jan 2026–Dec 2028*. -->
+  + **Análisis de efectividad, seguridad y viabilidad de unidades de ictus virtuales** (PI24/01807). <br> PI: *Dr. Ana Barragán Prieto*. Role: *Member of the Research Team*. <!-- Funding: *€58,750*. Period: *Jan 2025–Dec 2027*. -->
+  + **Efecto de la reducción del consumo de sodio en el deterioro cognitivo asociado a enfermedad neurovascular** (FISEVI 00400200103662, funded by ISANIDAD). <br> PI: *Dr. Soledad Pérez Sánchez*. Role: *Member of the Research Team*. <!-- Funding: *€5,000*. Period: *Mar 2026–Mar 2027*. -->
+  + **Mathematical optimization for machine learning in complex networks: Foundations and methodological contributions** [(PID2024‑156594NB‑C21)](https://prisma.us.es/financiacion/18006). <br> PIs: *Prof. Justo Puerto, Prof. Víctor Blanco*. Role: *Member of the Research Team*. <!-- Funding: *€185,000*. Period: *Sep 2025–Aug 2029*. -->
+  + **Red Temática: Ciencia de la Localización y Problemas Relacionados** [(RED2022‑134149‑T)](https://redloca.es/). <br> PI: *Prof. Víctor Blanco*. Role: *Member of the Research Team*. <!-- Funding: *€20,000*. Period: *Jun 2023–Nov 2025*. -->
+  + **Proyecto ETNIAS: Estrategias para administración de Terapias Neuroprotectoras para el Ictus Isquémico identificado mediante biomarcadores en las Ambulancias de Sevilla** [(PI21/01158)](https://www.fisevi.com/images/documentos/fichas/PI21.01158.pdf). <br> PI: *Dr. Joan Montaner Villalonga*. Role: *Member of the Research Team*. <!-- Funding: *€246,840*. Period: *Jan 2022–Jun 2026*. -->
+  + **Optimization on data science and network design problems: Large scale network models meet optimization and data science tools** [(PID2020-114594GB-C21)](https://prisma.us.es/financiacion/14686). <br> PIs: *Prof. Justo Puerto, Prof. Víctor Blanco*. Role: *Contracted Researcher*. <!-- Funding: *€209,935*. Period: *Sep 2021–Jul 2026*. -->
+  + **Nuevos resultados sobre los problemas de diseño y optimización en redes complejas: Aplicaciones al diseño de ciudades inteligentes** [(US-1256951)](https://prisma.us.es/financiacion/3200). <br> PIs: *Prof. Justo Puerto, Prof. José F. López-Blázquez*. Role: *Contracted Researcher*. <!-- Funding: *€80,000*. Period: *Feb 2020–Apr 2022*. -->
+  + **Retos de la optimización combinatoria en los nuevos modelos de redes complejas y ciencia de datos** [(P18-FR-1422)](https://prisma.us.es/financiacion/3107). <br> PIs: *Prof. Justo Puerto, Prof. Antonio M. Rodríguez-Chía*. Role: *Contracted Researcher*. <!-- Funding: *€109,750*. Period: *Jan 2020–Jan 2023*. -->
 
 - <span class="specialelite"> **Other academic activities** (organization, editorial work, scientific service, outreach, etc.) </span>
 
-  + [**Outreach Commission, Spanish Society of Statistics, Operations Research and Data Science (SEIO)**](https://www.seio.es/comisiones-seio/) (Mar 2026–present). Role: Coordinator.  
+  + [**Dissemination and Outreach Commission, Spanish Society of Statistics, Operations Research and Data Science (SEIO)**](https://www.seio.es/comisiones-seio/) (Mar 2026–present). Role: Coordinator.  
   <!-- + **III Conference for Young Researchers from Los Barrios** (Mar 2026) — City Hall of Los Barrios, Cádiz, Spain. Role: Organizer of a round table.   -->
   + [**Outreach Commission, IMUS – Institute of Mathematics, University of Seville (María de Maeztu Unit)**](https://www.imus.us.es/www/#organigrama) (Jan 2026–present). Role: Member.  
   + [**1st International New Researchers Conference (IMS)**](https://www.imus.us.es/) (Dec 11–12, 2025) — Institute of Mathematics, University of Seville, Seville, Spain. Role: Chair of the Organizing Committee.  
@@ -217,7 +218,8 @@ y con lo puesto... <br>
 
 - <span class="specialelite"> **Awards** </span>
 
-  + [**Second prize in the LI Mathematical Olympiad (local phase)**](https://gaceta.rsme.es/abrir.php?id=1279) (February 2016). *Royal Spanish Mathematical Society*.
+  + [**Title of Neighbourhood and Citizenship of Los Barrios** (*Título de Vecindad y Ciudadanía*), Science category](https://prensa.ayto-losbarrios.es/el-pleno-de-los-barrios-aprueba-las-personas-y-entidades-que-seran-homenajeadas-el-28-de-febrero-4/) (November 2026). *Los Barrios City Council*. Unanimously awarded by the Municipal Plenary.
+  + [**Second prize in the LI Mathematical Olympiad (local phase)**](https://gaceta.rsme.es/abrir.php?id=1279) (March 2015). *Royal Spanish Mathematical Society*.
   + [**Third prize in the II Rhetoric and Argumentation Contest**](https://youtu.be/6hY3pNP7N3c?si=QDsRqOBN49Rf7Wpl) (May 2015). *Edith Stein Institute of Philosophy*.
 
 - <span class="specialelite"> **Dissertations and other projects** </span>
@@ -229,7 +231,7 @@ y con lo puesto... <br>
   
 <!-- + [Una breve introducción a CSS](http://torrejonvalenzuela.sytes.net/intro_css/) -->
 
-... not enough? Have a look to my [CV](pdf/CV.pdf)
+... not enough? Have a look at my [CV](pdf/CV.pdf)
 
 <div class="tesis">
 <a href="pdf/PhD.pdf"><img class="tesis-portada" src="images/portada_tesis.png" alt="Portada de la tesis: Ordered Optimization: Theory, Algorithms and Applications"></a>
@@ -257,6 +259,7 @@ A podcast by Nono Domingo Ruiz and me, broadcast by [Canal Sur Radio Andalucía]
 
 ### <span class="specialelite"> `r emo::ji("speaking")` Scientific dissemination and media </span>
 
+- **Boletín de Estadística e Investigación Operativa (BEIO)** - Editorial: "Difusión y divulgación para hacernos visibles". Forte, A.; Torrejon, A. BEIO 42(3), 5–8 (2026), [doi.org/10.63552/beio.2026.42.3.01](https://doi.org/10.63552/beio.2026.42.3.01)
 - **Revista Muy Interesante** - [¿Qué es poesía? ¿Y tú me lo preguntas? Poesía = Óptimo f(Tú)](https://www.fundacionmuyinteresante.org/que-es-poesia-y-tu-me-lo-preguntas-poesia-optimo-ftu.html)
 - **III Jornada Jóvenes Investigadores Barreños**
   + [Ayuntamiento de Los Barrios](https://prensa.ayto-losbarrios.es/celebradas-las-iii-jornadas-de-jovenes-investigadores-para-fomentar-el-talento-y-la-orientacion-profesional/)
@@ -281,7 +284,7 @@ A podcast by Nono Domingo Ruiz and me, broadcast by [Canal Sur Radio Andalucía]
   + [8 Directo](https://www.8directo.com/los-barrios/cuatro-jovenes-investigadores-barrenos-trasladan-su-experiencia-estudiantes-ies_621479_102.html)
   + [Área Campo de Gibraltar](https://www.diarioarea.com/2024/12/03/ii-jornada-jovenes-investigadores-barrenos-para-jueves-5-diciembre/?fbclid=IwY2xjawKRqwBleHRuA2FlbQIxMQBicmlkETFFcnU5ZzdyS05PbGZEREhNAR7S1w0iFlwuAe96oCn5Sipla0iLxq4YLRCSi8C-vWQN6tcxYO9QBSAl83JQJA_aem_Ws3yaqaAkMHZyDNgtWf1wQ)
   + [Portal de Cádiz](https://www.portaldecadiz.com/provinciacadiz/118332-inspiradoras-historias-de-jovenes-investigadores-en-los-barrios)
-  + [Radio Bahía de Giblartar](https://radiobahiagibraltar.es/la-ii-jornada-jovenes-investigadores-barrenos-para-el-jueves-5-de-diciembre/)
+  + [Radio Bahía de Gibraltar](https://radiobahiagibraltar.es/la-ii-jornada-jovenes-investigadores-barrenos-para-el-jueves-5-de-diciembre/)
   + [Iniciativa Comarcal](https://iniciativacomarcal.com/el-posito-acogera-la-ii-jornada-jovenes-investigadores-barrenos-el-5-de-diciembre/)
 - **Fundación Descubre** - [“Hace 10 años asistí como alumno a un Café con Ciencia y ahora participo para contar a los estudiantes qué es ser investigador”](https://fundaciondescubre.es/noticias/de-alumno-a-profesor-en-un-cafe-con-ciencia-para-despertar-vocaciones-cientificas/)
 - **Café con Ciencia** - [Alberto Torrejón, investigador de la Universidad de Sevilla: «Participar en un Café con Ciencia despertó mi interés por las matemáticas»](https://cafeconciencia.fundaciondescubre.es/noticias/alberto-torrejon-investigador-de-la-universidad-de-sevilla-participar-en-un-cafe-con-ciencia-desperto-mi-interes-por-las-matematicas/)
@@ -290,12 +293,12 @@ A podcast by Nono Domingo Ruiz and me, broadcast by [Canal Sur Radio Andalucía]
   + [8 Directo](https://www.8directo.com/los-barrios/jovenes-investigadores-barrenos-protagonizan-jornada-motivar-alumnos-institutos_609756_102.html)
   + [Área Campo de Gibraltar](https://www.diarioarea.com/2023/10/24/jovenes-investigadores-barrenos-que-ensenan-a-otros-jovenes-una-jornada-pionera-en-la-comarca/)
   + [Andalucía Información](https://andaluciainformacion.es/andalucia/1393071/los-barrios-reune-a-jovenes-investigadores-de-la-localidad-en-una-jornada-el-lunes-30/)
-- **Colaboration with QuantumFracture** - [¿Puedes Ganar Siempre a Pokémon con Matemáticas?](https://youtu.be/ciQR2jehJiI?si=iZydQbrlYQoTlp5c)
-- **Colaboration with Facultad de Matemáticas de la Universidad de Sevilla** - [Un Billar Elíptico](https://youtu.be/sZeKmyL7LdM?si=BEgNPv2enV0a703I)
+- **Collaboration with QuantumFracture** - [¿Puedes Ganar Siempre a Pokémon con Matemáticas?](https://youtu.be/ciQR2jehJiI?si=iZydQbrlYQoTlp5c)
+- **Collaboration with Facultad de Matemáticas de la Universidad de Sevilla** - [Un Billar Elíptico](https://youtu.be/sZeKmyL7LdM?si=BEgNPv2enV0a703I)
 - **Salón del Estudiante de la Universidad de Sevilla 2021** - [Matemáticas a través de maquetas: Un billar elíptico](https://tv.us.es/media/MATEM%C3%81TICAS+A+TRAV%C3%89S+DE+MAQUETAS.+UN+BILLAR+EL%C3%8DPTICO/1_9o3c34e9/233736812)
 - **Invited talk at Facultad de Matemáticas de la Universidad de Sevilla** - [PiDay talk 2024](https://youtu.be/nDZO3nNE9J4?si=Nis96j4WqZ4emYb_)
 - **La Locomotora** - [Interview](https://www.twitch.tv/videos/1783768829)
-- **TalleR of the R Users Asscoiation of Murcia** - [Optimización, Solvers y R con ejemplos](https://www.youtube.com/watch?v=FMfUo-COP8c)
+- **TalleR of the R Users Association of Murcia** - [Optimización, Solvers y R con ejemplos](https://www.youtube.com/watch?v=FMfUo-COP8c)
 - **Podcast "La Camarilla"** - [La Hoguera de Kurt Gödel](https://go.ivoox.com/rf/67089001)
 - **Blog de prensa del Ayuntamiento de Los Barrios** - [Romero recibe el Alcaldía a Alberto Torrejón Valenzuela, segundo premio en la LI Olimpiada Matemática](https://prensa.ayto-losbarrios.es/romero-recibe-el-alcaldia-a-alberto-torrejon-valenzuela-segundo-premio-en-la-li-olimpiada-matematica/)
 - **Noticias de la Villa** - [Alberto Torrejón del Sierra Luna segundo clasificado en la Olimpiada de Matemática](https://www.noticiasdelavilla.net/alberto-torrejon-del-sierra-luna-segundo-clasificado-en-la-olimpiada-de-matematica/)
@@ -317,8 +320,8 @@ A podcast by Nono Domingo Ruiz and me, broadcast by [Canal Sur Radio Andalucía]
   <a class="css-button-3d nenufar" href="https://github.com/albtorval" target="_blank"><i class="fa fa-github fa-2x"></i></a>
   <a class="css-button-3d green" href="https://stackoverflow.com/users/9373493/alberto-torrejon-valenzuela" target="_blank"><i class="fa fa-stack-overflow fa-2x"></i></a>
   <br><br>
-  <a class="css-button-3d gray" href="https://x.com/albertorrejval" target="_blank"><i class="fa fa-twitter fa-2x"></i></a>
-  <a class="css-button-3d red" href="https://www.youtube.com/channel/UCKVeevNH8YhcPlIfNQv2Z9g?view_as=subscriber" target="_blank"><i class="fa fa-youtube fa-2x"></i></a>
+  <a class="css-button-3d gray" href="https://x.com/albertorrejval" target="_blank">`r fa("x-twitter", height = "30px")`</a>
+  <a class="css-button-3d red" href="https://www.youtube.com/@albertorrejonval" target="_blank"><i class="fa fa-youtube fa-2x"></i></a>
   <a class="css-button-3d lilon" href="https://www.linkedin.com/in/alberto-torrej%C3%B3n-valenzuela-851680174/" target="_blank"><i class="fa fa-linkedin fa-2x"></i></a>
     <a class="css-button-3d rsalmon" href="https://www.instagram.com/albertorrejonval/?hl=es" target="_blank"><i class="fa fa-instagram fa-2x"></i></a>
   <br><br>

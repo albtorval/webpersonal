@@ -23,7 +23,7 @@ toc = false
     fullWidthTheme = false
     centerTheme = false
     description = "Web personal de Alberto Torrejón Valenzuela"
-    footer = "Alberto Torrejón Valenzuela | [Github](https://github.com/albtorval) | [Twitter](https://twitter.com/ajedre97) | [LinkedIn](https://www.linkedin.com/in/alberto-torrej%C3%B3n-valenzuela-851680174/)"
+    footer = "Alberto Torrejón Valenzuela | [Github](https://github.com/albtorval) | [X](https://x.com/albertorrejval) | [LinkedIn](https://www.linkedin.com/in/alberto-torrej%C3%B3n-valenzuela-851680174/)"
     custom_css = ["css/theme-override.css"]
 
 [[menu.main]]
